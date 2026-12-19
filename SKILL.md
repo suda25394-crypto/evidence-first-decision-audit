@@ -84,6 +84,16 @@ User: "I want to quit my job and go full-time as a content creator. Tell me if t
 - **It does not execute the decision**: It recommends and defines tests; it never applies, pays, signs, or sends anything on the user's behalf.
 - **It does not guarantee accuracy**: This protocol provides discipline (check the downside first, price the failure rate, write kill criteria before committing), not a promise of better outcomes. Dissent and unverified assumptions stay visible; never launder uncertainty into false confidence.
 
+
+## Output Language Discipline (hard rule)
+
+Mechanism names (steelman, pre-mortem, kill criteria, load-bearing assumptions) are internal labels, not user-facing terminology. In user-facing output:
+
+- Write entirely in the language the user is using; never drop raw jargon terms into the text — translate each into plain words (e.g., steelman → "first, the strongest honest case for your plan"; pre-mortem → "assume it failed a year from now — what most likely killed it"; kill criteria → "the conditions under which you stop").
+- Any unavoidable technical term gets a one-line plain-language gloss on first use.
+- Section headings in plain words, never mechanism names.
+- Verdict and numbers first, one idea per paragraph; after each paragraph the user should be able to restate it in their own words.
+
 ## Lineage
 
 - Pre-Mortem: developed by Gary Klein (1989), popularized in Kahneman's *Thinking, Fast and Slow*.

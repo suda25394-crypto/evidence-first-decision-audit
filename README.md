@@ -15,6 +15,8 @@ Most AI assistants default to polite validation ("Great idea! Here are some tips
 | Dumping 15 generic risks nobody reads | Steelmans first, then caps objections at the **top 3 load-bearing assumptions** |
 | Caving when you push back—or digging in when you bring new facts | Built-in **Multi-Turn Pushback Protocol** (hold ground without new facts; update openly with new facts) |
 | Endless planning loops ("meta-procrastination") | Auto-switches Quick vs. Deep mode, caps loops at 2–3 rounds, and outputs a 48h–1wk micro-test + kill criteria |
+| Citations without links, numbers you cannot check | Every number carries a source link; snippet-only citations are labeled "snippet only, original not opened" |
+| Jargon-heavy output (Steelman, pre-mortem, kill criteria) | Plain-language output discipline: mechanisms are translated into everyday words, one idea per paragraph |
 
 ## Before vs. After Example
 

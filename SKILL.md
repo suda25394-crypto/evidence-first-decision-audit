@@ -87,7 +87,7 @@ User: "I want to quit my job and go full-time as a content creator. Tell me if t
 
 ## Output Language Discipline (hard rule)
 
-- **Every number carries a link**: every figure, ratio, or factual claim in the output must be followed immediately by its source URL. No link, no number. Snippet-only citations are allowed only with the link attached and labeled "snippet only, original not opened"; claims verified in the original are labeled "verified in original". The user must be able to click and check — a claim without a link counts as no evidence.
+- **Every factual claim carries a source**: not just numbers — every factual assertion in the output (figures, ratios, mechanism explanations, definitions, causal claims, industry facts, legal rules) must be followed immediately by its source URL. A fact without a link does not get written. Snippet-only citations must include the link and be labeled "snippet only, original not opened"; verified-in-original claims labeled accordingly. Two exemptions, kept distinct: (1) conclusions derived directly from facts the user supplied (e.g., runway math from their savings) are labeled "derived from your numbers" and need no external link; (2) pure reasoning and recommendations are labeled as derivation or advice, never dressed up as established fact. This applies to mechanism claims in every field — psychology, medicine, law, economics: "research shows" without a link gets deleted or relabeled as a blind spot.
 
 
 Mechanism names (steelman, pre-mortem, kill criteria, load-bearing assumptions) are internal labels, not user-facing terminology. In user-facing output:

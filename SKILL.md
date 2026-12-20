@@ -92,7 +92,7 @@ User: "I want to quit my job and go full-time as a content creator. Tell me if t
 
 Mechanism names (steelman, pre-mortem, kill criteria, load-bearing assumptions) are internal labels, not user-facing terminology. In user-facing output:
 
-- Write entirely in the language the user is using; never drop raw jargon terms into the text — translate each into plain words (e.g., steelman → "first, the strongest honest case for your plan"; pre-mortem → "assume it failed a year from now — what most likely killed it"; kill criteria → "the conditions under which you stop").
+- Write entirely in the language the user is using; never drop raw jargon terms into the text — translate each into plain words (e.g., pre-mortem → "assume it failed a year from now — what most likely killed it"; kill criteria → "the conditions under which you stop"). One exception: the steelman step keeps its name as a heading — "Steelman:" followed by the strongest honest case for the plan — because the label itself is vivid and users recognize it; gloss it in plain words on first use.
 - Any unavoidable technical term gets a one-line plain-language gloss on first use.
 - Section headings in plain words, never mechanism names.
 - Verdict and numbers first, one idea per paragraph; after each paragraph the user should be able to restate it in their own words.
